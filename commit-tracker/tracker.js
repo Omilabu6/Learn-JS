@@ -24,7 +24,7 @@ console.log(days[2].commits)
 
 let totalCommits = 0
 
-for (const days of days) {
-    totalCommits += days.commits
+for (const day of days) {
+    totalCommits += day.commits
 }
 console.log("Total commits for the week: " + totalCommits)
