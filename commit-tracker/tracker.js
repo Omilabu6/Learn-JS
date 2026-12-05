@@ -1,7 +1,7 @@
 console.log("commit tracker started")
 const today = {
     date:"2026-12-05",
-    "number-of-commits":1,
+    commits:3, //just change to 3??
     stack:"backend"
 
 }
