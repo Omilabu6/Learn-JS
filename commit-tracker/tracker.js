@@ -12,3 +12,12 @@ else {
     console.log("Nahh go level up bruh")
 }
 console.log(today)
+
+const days =[
+   {title:"Friday" ,date:"2026-12-04", commits: 2, stack:"frontend"},
+   {title:"Saturday" ,date:"2026-12-05", commits: 1, stack:"backend"},
+   {title:"Sunday" ,date:"2026-12-06", commits: 3, stack:"frontend"}
+]
+console.log (days)
+console.log(days[1])
+console.log(days[2].commits)
