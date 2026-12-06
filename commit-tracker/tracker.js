@@ -39,4 +39,3 @@ const nextWeek = [
 ]
 
 console.log(getTotalCommit(nextWeek))
-//i need to learn for loop and distinguish when to use i and of
