@@ -25,8 +25,9 @@ console.log(days[2].commits)
 
 function getTotalCommit(list){
     let totalCommits = 0
-for (const day of list) {
-    totalCommits += day.commits
+
+for (i = 0 ; i<list.length ; i++){
+    totalCommits += list[i].commits
 }
 return totalCommits
 }
