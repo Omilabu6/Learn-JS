@@ -25,10 +25,17 @@ console.log(days[2].commits)
 
 function getTotalCommit(list){
     let totalCommits = 0
-for (const day of days) {
+for (const day of list) {
     totalCommits += day.commits
 }
 return totalCommits
 }
 console.log(getTotalCommit(days))
+
+const nextWeek = [
+    {title:"Monday" ,date:"2026-12-07", commits: 2, stack:"frontend"},
+    {title:"Tuesday" ,date:"2026-12-08", commits: 1, stack:"backend"},
+]
+
+console.log(getTotalCommit(nextWeek))
 //i need to learn for loop and distinguish when to use i and of
