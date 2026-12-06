@@ -28,3 +28,5 @@ for (const day of days) {
     totalCommits += day.commits
 }
 console.log("Total commits for the week: " + totalCommits)
+
+//i need to learn for loop and distinguish when to use i and of
