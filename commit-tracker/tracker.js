@@ -41,5 +41,7 @@ const nextWeek = [
 console.log(getTotalCommit(nextWeek))
 
 const nextWeek2 = [
-    {title:"Wednesday", date:"2026-12-09", commit:5, st}
+    {title:"Wednesday", date:"2026-12-09", commit:5, stack:"backend"},
+    {title:"Thursday "}
+
 ]
