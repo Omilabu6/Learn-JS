@@ -22,11 +22,13 @@ console.log (days)
 console.log(days[1])
 console.log(days[2].commits)
 
-let totalCommits = 0
 
+function getTotalCommit(list){
+    let totalCommits = 0
 for (const day of days) {
     totalCommits += day.commits
 }
-console.log("Total commits for the week: " + totalCommits)
-
+return totalCommits
+}
+console.log(getTotalCommit(days))
 //i need to learn for loop and distinguish when to use i and of
