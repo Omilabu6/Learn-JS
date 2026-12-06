@@ -49,5 +49,8 @@ const nextWeek2 = [
 
 function getTotalCommitForWeeks(weeks){
    let totalWeekCommit = 0
-   for (i=0 , i < weeks.length , i++) 
+   for (i=0 , i < weeks.length , i++) {
+    totalWeekCommit += weeks[i].commit
+    return totalWeekCommit
+}
 }
