@@ -1,44 +1,45 @@
 console.log("commit tracker started")
-const today = {
-    date:"2026-12-05",
-    commits:3, //just change to 3??
-    stack:"backend"
 
+const today = {
+  date: "2026-12-05",
+  commits: 3,
+  stack: "backend"
 }
-if (today.stack === "backend") {
-    console.log("I am such a cool backend dev")
-} 
-else {
-    console.log("Nahh go level up bruh")
-}
+
 console.log(today)
 
-const days =[
-   {title:"Friday" ,date:"2026-12-04", commits: 2, stack:"frontend"},
-   {title:"Saturday" ,date:"2026-12-05", commits: 1, stack:"backend"},
-   {title:"Sunday" ,date:"2026-12-06", commits: 3, stack:"frontend"}
+const days = [
+  { title: "Friday", date: "2026-12-04", commits: 2, stack: "frontend" },
+  { title: "Saturday", date: "2026-12-05", commits: 1, stack: "backend" },
+  { title: "Sunday", date: "2026-12-06", commits: 3, stack: "frontend" }
 ]
-console.log (days)
-console.log(days[1])
-console.log(days[2].commits)
-
-
-function getTotalCommit(list, stack){
-        let totalCommits = 0
-
-    for (let i = 0 ; i<list.length ; i++){
-
-        if (list[i].stack === stack) {
-        totalCommits += list[i].commits
-    }
-   return totalCommits
-}
-console.log(getTotalCommit(days, "frontend"))
 
 const nextWeek = [
-    {title:"Monday" ,date:"2026-12-07", commits: 2, stack:"frontend"},
-    {title:"Tuesday" ,date:"2026-12-08", commits: 1, stack:"backend"},
+  { title: "Monday", date: "2026-12-07", commits: 2, stack: "frontend" },
+  { title: "Tuesday", date: "2026-12-08", commits: 1, stack: "backend" }
 ]
 
-console.log(getTotalCommit(nextWeek, "backend"))
+// adds up every day's commits
+function getTotalCommits(list) {
+  let total = 0
+  for (let i = 0; i < list.length; i++) {
+    total += list[i].commits
+  }
+  return total
 }
+
+// adds up only the days that match the stack you pass in
+function getCommitsByStack(list, stack) {
+  let total = 0
+  for (let i = 0; i < list.length; i++) {
+    if (list[i].stack === stack) {
+      total += list[i].commits
+    }
+  }
+  return total
+}
+
+console.log(getTotalCommits(days))                  // 6
+console.log(getCommitsByStack(days, "frontend"))    // 5
+console.log(getCommitsByStack(days, "backend"))     // 1
+console.log(getCommitsByStack(nextWeek, "backend")) // 1
