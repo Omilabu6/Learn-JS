@@ -40,4 +40,3 @@ const nextWeek = [
 
 console.log(getTotalCommit(nextWeek))
 
-//hi
