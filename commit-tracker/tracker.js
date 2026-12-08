@@ -26,7 +26,7 @@ console.log(days[2].commits)
 function getTotalCommit(list){
     let totalCommits = 0
 
-for (i = 0 ; i<list.length ; i++){
+  for (let i = 0 ; i<list.length ; i++){
     totalCommits += list[i].commits
 }
 return totalCommits
@@ -40,4 +40,3 @@ const nextWeek = [
 
 console.log(getTotalCommit(nextWeek))
 
-//
