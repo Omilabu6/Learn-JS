@@ -23,20 +23,22 @@ console.log(days[1])
 console.log(days[2].commits)
 
 
-function getTotalCommit(list){
-    let totalCommits = 0
+function getTotalCommit(list, stack){
+        let totalCommits = 0
 
-  for (let i = 0 ; i<list.length ; i++){
-    totalCommits += list[i].commits
+    for (let i = 0 ; i<list.length ; i++){
+
+        if (list[i].stack === stack) {
+        totalCommits += list[i].commits
+    }
+   return totalCommits
 }
-return totalCommits
-}
-console.log(getTotalCommit(days))
+console.log(getTotalCommit(days, "frontend"))
 
 const nextWeek = [
     {title:"Monday" ,date:"2026-12-07", commits: 2, stack:"frontend"},
     {title:"Tuesday" ,date:"2026-12-08", commits: 1, stack:"backend"},
 ]
 
-console.log(getTotalCommit(nextWeek))
-
+console.log(getTotalCommit(nextWeek, "backend"))
+}
