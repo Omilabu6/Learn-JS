@@ -40,3 +40,10 @@ const nextWeek = [
 
 console.log(getTotalCommit(nextWeek))
 
+
+
+let print = ""
+for ( i = 0 ; i<3 ; i++){
+ print += " Hello World "
+}
+console.log(print)
